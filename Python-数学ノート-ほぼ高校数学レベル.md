@@ -165,4 +165,5 @@ Python Sympy を利用して、数学を学習
 メモ  
 前のページ  
 Python 数学学習 https://enchantjs.wiki.fc2.com/  
+大人の Python・数学・情報 https://www.mag2.com/m/0001685552 
 
