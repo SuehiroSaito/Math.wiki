@@ -162,7 +162,7 @@ Python Sympy を利用して、数学を学習
 ***微分法 [#w4b7c81b]
 ***積分法 [#ha6203b5]
 
-メモ
-前のページ
-Python 数学学習 https://enchantjs.wiki.fc2.com/
+メモ  
+前のページ  
+Python 数学学習 https://enchantjs.wiki.fc2.com/  
 
